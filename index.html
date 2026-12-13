@@ -1,1 +1,73 @@
 
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Eco Murals | Esteban Camacho</title>
+
+<style>
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  background: #f7f6f2;
+  color: #222;
+  font-family: Arial, sans-serif;
+}
+
+header {
+  padding: 35px 5%;
+}
+
+h1 {
+  font-size: 30px;
+  letter-spacing: 3px;
+  font-weight: 400;
+}
+
+.gallery {
+  display: flex;
+  gap: 20px;
+  overflow-x: auto;
+  padding: 20px 5% 40px;
+  scroll-snap-type: x mandatory;
+}
+
+.gallery img {
+  flex: 0 0 80vw;
+  width: 80vw;
+  height: 65vh;
+  object-fit: cover;
+  scroll-snap-align: start;
+}
+
+footer {
+  padding: 25px 5%;
+  color: #777;
+}
+</style>
+</head>
+
+<body>
+
+<header>
+  <h1>ESTEBAN CAMACHO</h1>
+  <p>PUBLIC ART · ECOLOGY · COMMUNITY</p>
+</header>
+
+<div class="gallery">
+  <img src="https://images.unsplash.com/photo-1541961017774-22349e4a1262?w=1400" alt="Artwork">
+  <img src="https://images.unsplash.com/photo-1579783902614-a3fb3927b6a5?w=1400" alt="Artwork">
+  <img src="https://images.unsplash.com/photo-1577083552431-6e5fd01aa342?w=1400" alt="Artwork">
+</div>
+
+<footer>
+  Environmental art and community murals
+</footer>
+
+</body>
+</html>
+
