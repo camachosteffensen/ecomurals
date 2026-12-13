@@ -4,7 +4,8 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Eco Murals | Esteban Camacho</title>
+
+<title>Esteban Camacho | Eco Murals</title>
 
 <style>
 * {
@@ -14,38 +15,64 @@
 body {
   margin: 0;
   background: #f7f6f2;
-  color: #222;
+  color: #242424;
   font-family: Arial, sans-serif;
 }
 
 header {
-  padding: 35px 5%;
+  padding: 35px 5% 25px;
 }
 
 h1 {
-  font-size: 30px;
-  letter-spacing: 3px;
+  font-size: 26px;
   font-weight: 400;
+  letter-spacing: 4px;
+  margin: 0 0 10px;
+}
+
+.subtitle {
+  font-size: 11px;
+  letter-spacing: 3px;
+  color: #777;
+}
+
+.intro {
+  padding: 25px 5%;
+  max-width: 700px;
+  line-height: 1.6;
 }
 
 .gallery {
   display: flex;
-  gap: 20px;
+  gap: 30px;
   overflow-x: auto;
-  padding: 20px 5% 40px;
+  padding: 20px 5% 35px;
   scroll-snap-type: x mandatory;
+  scroll-behavior: smooth;
+  scrollbar-width: thin;
 }
 
-.gallery img {
-  flex: 0 0 80vw;
-  width: 80vw;
-  height: 65vh;
-  object-fit: cover;
+.project {
+  flex: 0 0 85vw;
   scroll-snap-align: start;
 }
 
+.project img {
+  width: 100%;
+  height: 65vh;
+  object-fit: cover;
+  display: block;
+}
+
+.caption {
+  padding-top: 15px;
+  font-size: 13px;
+  letter-spacing: 1px;
+}
+
 footer {
-  padding: 25px 5%;
+  padding: 35px 5%;
+  font-size: 12px;
   color: #777;
 }
 </style>
@@ -55,19 +82,42 @@ footer {
 
 <header>
   <h1>ESTEBAN CAMACHO</h1>
-  <p>PUBLIC ART · ECOLOGY · COMMUNITY</p>
+  <div class="subtitle">
+    PUBLIC ART · ECOLOGY · COMMUNITY
+  </div>
 </header>
 
+<section class="intro">
+  <p>
+    Large-scale murals connecting people, culture,
+    and the natural world. Exploring ecological
+    relationships, biodiversity, and our connection
+    to place through public art.
+  </p>
+</section>
+
 <div class="gallery">
-  <img src="https://images.unsplash.com/photo-1541961017774-22349e4a1262?w=1400" alt="Artwork">
-  <img src="https://images.unsplash.com/photo-1579783902614-a3fb3927b6a5?w=1400" alt="Artwork">
-  <img src="https://images.unsplash.com/photo-1577083552431-6e5fd01aa342?w=1400" alt="Artwork">
+
+  <div class="project">
+    <img src="https://images.unsplash.com/photo-1541961017774-22349e4a1262?w=1800" alt="Artwork example">
+    <div class="caption">01 — SELECTED ARTWORK</div>
+  </div>
+
+  <div class="project">
+    <img src="https://images.unsplash.com/photo-1579783902614-a3fb3927b6a5?w=1800" alt="Artwork example">
+    <div class="caption">02 — ARTISTIC DETAILS</div>
+  </div>
+
+  <div class="project">
+    <img src="https://images.unsplash.com/photo-1577083552431-6e5fd01aa342?w=1800" alt="Artwork example">
+    <div class="caption">03 — COLOR AND COMPOSITION</div>
+  </div>
+
 </div>
 
 <footer>
-  Environmental art and community murals
+  Esteban Camacho · Environmental and Community Art
 </footer>
 
 </body>
 </html>
-
